@@ -4,7 +4,7 @@ Software engineering graduate and master's student in information and communicat
 
 My research focuses on low-temperature silver precursors, particle-free silver inks, and flexible sensors. I build practical tools that turn repetitive research workflows into reliable, reusable software.
 
-## Featured project
+## Featured projects
 
 ### [origin-plotting-skill](https://github.com/mayufei666/origin-plotting-skill)
 
@@ -12,11 +12,17 @@ A Python tool and Codex skill that drives an already-open OriginLab Origin / Ori
 
 **Focus:** Python · Windows COM · LabTalk · Origin/OriginPro · research automation
 
+### [spectra-assistant](https://github.com/mayufei666/spectra-assistant)
+
+A Python CLI that cleans FTIR/XRD spectra, auto-detects percent-transmittance exports and converts them to absorbance, picks peaks, renders square paper-style figures, and builds a structured LLM prompt for candidate peak assignments with uncertainty. Tested with pytest; example data is synthetic.
+
+**Focus:** Python · NumPy · SciPy · Matplotlib · LLM applications · research data pipelines
+
 ## What I'm building next
 
 - A research experiment knowledge base with document retrieval, citations, and evaluation
 - FastAPI services for AI and data applications
-- Materials experiment data pipelines and formulation–performance modeling
+- Extending spectra-assistant with a FastAPI service and RAG over materials literature
 - Reproducible projects with tests, Docker, and clear documentation
 
 ## Background
